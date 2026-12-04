@@ -8,7 +8,7 @@ It is designed to provide students with a structured learning journey — starti
 
 ---
 
-##  Project Vision
+## Project Vision
 
 The main goal of this kit is to make embedded systems and electronics learning more practical and project-oriented.
 
@@ -40,7 +40,7 @@ By the end of the learning journey, students understand how individual electroni
 
 ---
 
-#  About the Hardware
+## About the Hardware
 
 The platform is built around the **VSDSquadron Ultra**, a RISC-V based development platform.
 
@@ -48,164 +48,60 @@ A **custom educational PCB** has been designed to work with the VSDSquadron Ultr
 
 The custom PCB reduces the need for repeated breadboard connections and provides an organized platform for performing experiments.
 
----
+## Custom PCB Features
 
-##  Custom PCB Features
+- On-board LEDs
+- Digital input/output interfaces
+- Energy measurement section
+- Voltage sensing interface
+- Current sensing interface
+- Additional PDM/expansion pins
+- Easily accessible GPIO connections
+- Dedicated experiment interfaces
+- Connections for the final Energy Meter project
 
-The custom educational PCB includes:
-
-* On-board LEDs
-* Digital input/output interfaces
-* Energy measurement section
-* Voltage sensing interface
-* Current sensing interface
-* Additional PDM/expansion pins
-* Easily accessible GPIO connections
-* Dedicated experiment interfaces
-* Connections for the final Energy Meter project
-
-The PCB is designed so that students can start with very simple experiments and progressively use the same hardware platform for more advanced applications.
-
----
-
-#  Learning Objectives
+## Learning Objectives
 
 After completing the experiments in this kit, students will gain practical knowledge of:
 
-* Basic electronics
-* Digital electronics
-* GPIO programming
-* Embedded programming
-* Digital input and output
-* Sensor interfacing
-* Analog signals
-* ADC
-* Voltage measurement
-* Current measurement
-* Power calculation
-* Energy calculation
-* RISC-V based embedded systems
-* Hardware and software integration
-* PCB-based product development
-* Real-world engineering projects
+- Basic and digital electronics
+- GPIO programming and embedded programming
+- Digital input and output
+- Sensor interfacing and analog signals
+- ADC
+- Voltage and current measurement
+- Power and energy calculation
+- RISC-V based embedded systems
+- Hardware/software integration
+- PCB-based product development
 
----
+## Learning Path
 
-#  Learning Path
+1. **Getting started:** board introduction, software setup, first program and upload.
+2. **Basic electronics:** LEDs, buttons, buzzer and GPIO.
+3. **GPIO and sensors:** digital/analog sensors and sensor-based control.
+4. **ADC and analog measurement:** analog signals, conversion and calibration.
+5. **Electrical measurement:** voltage, current, power and energy.
+6. **Smart Energy Meter:** integrate measurement, processing and dashboard.
 
-## Level 1 — Getting Started
+## Experiment List
 
-Students begin by understanding the development board and programming environment.
+| No. | Experiment | Main concept |
+|---:|---|---|
+| 01 | LED Blink | GPIO output |
+| 02 | Multiple LED Control | Digital output |
+| 03 | Push Button | Digital input |
+| 04 | LED + Push Button | Input/output |
+| 05 | Buzzer | GPIO control |
+| 06 | Sensor Interface | Sensor interfacing |
+| 07 | Analog Input | ADC |
+| 08 | Voltage Measurement | Voltage sensing |
+| 09 | Current Measurement | Current sensing |
+| 10 | Power Calculation | Embedded processing |
+| 11 | Energy Calculation | Energy measurement |
+| 12 | Smart Energy Meter | Complete application |
 
-### Topics
-
-* Introduction to VSDSquadron Ultra
-* Hardware overview
-* Software setup
-* Board connection
-* First program
-* Program upload
-* Basic program structure
-
----
-
-#  Level 2 — Basic Electronics
-
-Students begin with simple LED and GPIO experiments.
-
-### Experiments
-
-1. LED Blink
-2. Multiple LED Control
-3. Push Button
-4. LED + Push Button
-5. Buzzer
-6. Basic GPIO Experiments
-
-### Concepts
-
-* Digital HIGH
-* Digital LOW
-* GPIO
-* Digital input
-* Digital output
-* Resistors
-* Basic circuit understanding
-* Embedded programming fundamentals
-
----
-
-#  Level 3 — GPIO & Sensors
-
-After understanding basic GPIO, students move toward real-world inputs.
-
-### Topics
-
-* Digital sensors
-* Analog sensors
-* Sensor interfacing
-* GPIO input
-* GPIO output
-* Reading sensor values
-* Processing sensor data
-* Controlling outputs based on sensor inputs
-
----
-
-# Level 4 — ADC & Analog Measurement
-
-Students are introduced to analog signals and ADC.
-
-### Topics
-
-* Analog vs digital signals
-* ADC fundamentals
-* Reading analog values
-* ADC conversion
-* Sensor scaling
-* Calibration
-* Real-world measurement
-
-This stage prepares students for electrical measurement.
-
----
-
-#  Level 5 — Electrical Measurement
-
-Students now move from general sensors to electrical parameter measurement.
-
-### Topics
-
-* Voltage measurement
-* Current measurement
-* ADC-based measurement
-* Sensor calibration
-* Power calculation
-* Energy calculation
-
-Basic electrical relationships:
-
-```text
-Power = Voltage × Current
-```
-
-and:
-
-```text
-Energy = Power × Time
-```
-
-Students use these concepts to understand how electrical energy consumption can be monitored using an embedded system.
-
----
-
-#  Level 6 — Smart Energy Meter
-
-The final stage of the learning journey is the **Smart Energy Meter**.
-
-This project combines the concepts learned throughout the previous experiments.
-
-### System Concept
+## Smart Energy Meter Concept
 
 ```text
              ELECTRICAL LOAD
@@ -234,129 +130,31 @@ This project combines the concepts learned throughout the previous experiments.
           Energy Dashboard
 ```
 
----
-
-#  Energy Meter Concept
-
-The energy meter uses electrical measurements and embedded processing to calculate useful energy parameters.
-
-The basic calculation is:
+Basic relationships:
 
 ```text
 Power = Voltage × Current
-```
-
-Energy can then be calculated based on power and time:
-
-```text
 Energy = Power × Time
 ```
 
-The final system demonstrates how sensor data can be acquired, processed and converted into meaningful electrical information.
+## Detailed Documentation
 
----
+The expanded hardware reference, Arduino IDE setup guide, experiment roadmap, pin-mapping worksheet and safety notes are maintained in the **[Documentation folder](Documentation/README.md)**.
 
-#  Final Project
+Start here:
 
-## Smart Energy Meter
+- [Hardware overview and visible PCB component inventory](Documentation/hardware/README.md)
+- [Pin-mapping verification worksheet](Documentation/hardware/PIN_MAPPING.md)
+- [Arduino IDE and external board package setup](Documentation/arduino-ide/README.md)
+- [Practical experiment roadmap and experiment template](Documentation/experiments/README.md)
+- [Safety guidelines](Documentation/SAFETY.md)
+- [Revision history](Documentation/REVISION_HISTORY.md)
 
-The final project integrates:
+## PCB Image
 
-* Voltage sensing
-* Current sensing
-* ADC acquisition
-* Embedded programming
-* Data processing
-* Power calculation
-* Energy calculation
-* Data visualization
+The custom PCB is the educational interface between the student and the VSDSquadron Ultra. Add the approved PCB render or photograph to the repository and link it here.
 
-The final project is intended to demonstrate how a RISC-V-based embedded platform can be used to develop a practical real-world application.
-
----
-
-#  Experiment List
-
-| No. | Experiment           | Main Concept         |
-| --- | -------------------- | -------------------- |
-| 01  | LED Blink            | GPIO Output          |
-| 02  | Multiple LED Control | Digital Output       |
-| 03  | Push Button          | Digital Input        |
-| 04  | LED + Push Button    | Input / Output       |
-| 05  | Buzzer               | GPIO Control         |
-| 06  | Sensor Interface     | Sensor Interfacing   |
-| 07  | Analog Input         | ADC                  |
-| 08  | Voltage Measurement  | Voltage Sensing      |
-| 09  | Current Measurement  | Current Sensing      |
-| 10  | Power Calculation    | Embedded Processing  |
-| 11  | Energy Calculation   | Energy Measurement   |
-| 12  | Smart Energy Meter   | Complete Application |
-
----
-
-#  Hardware Platform
-
-The kit uses the **VSDSquadron Ultra** as its main processing platform.
-
-The platform provides interfaces that can be used for embedded experiments, sensor interfacing and expansion.
-
-### Platform capabilities include:
-
-* RISC-V based processing
-* GPIO
-* ADC
-* UART
-* SPI
-* I2C
-* Expansion interfaces
-* USB interface
-* Wireless capability through the onboard wireless platform
-
-
-
----
-
-# Custom PCB
-
-The custom PCB is the main educational interface between the student and the VSDSquadron Ultra.
-
-Instead of connecting every component individually on a breadboard, students can use the dedicated hardware provided on the PCB.
-
-<img width="1600" height="736" alt="image" src="https://github.com/user-attachments/assets/c765a59f-d21c-4bd6-8b0a-6f8b56ece7bb" />
-
-
-### The PCB provides:
-
-```text
-VSDSquadron Ultra
-        │
-        ├── LEDs
-        │
-        ├── Digital Inputs
-        │
-        ├── Sensor Interfaces
-        │
-        ├── ADC Interfaces
-        │
-        ├── Voltage Measurement
-        │
-        ├── Current Measurement
-        │
-        ├── Energy Measurement
-        │
-        └── Expansion / PDM Pins
-```
-
----
-
-
-
-
----
-
-#  Educational Methodology
-
-The kit follows a simple learning methodology:
+## Educational Methodology
 
 ```text
 LEARN
@@ -374,50 +172,22 @@ INTEGRATE
 CREATE
 ```
 
-Students do not simply copy the final Energy Meter project.
+Students learn individual building blocks and combine them into a complete application.
 
-Instead, they first learn the individual building blocks and then combine them.
+## Project Status
 
-For example:
+| Component | Status |
+|---|---|
+| VSDSquadron Ultra integration | Completed (as recorded in project notes) |
+| Custom educational PCB | Completed (as recorded in project notes) |
+| LED and GPIO experiments | In development |
+| Sensor experiments | In development |
+| ADC experiments | Previously marked completed; re-verify against current hardware |
+| Voltage/current/energy measurement | Previously marked completed; re-verify against current hardware |
+| Smart Energy Meter | Previously marked completed; re-verify against current hardware |
 
-```text
-LED
- ↓
-GPIO
- ↓
-Button
- ↓
-Sensor
- ↓
-ADC
- ↓
-Voltage
- ↓
-Current
- ↓
-Power
- ↓
-Energy
- ↓
-Smart Energy Meter
-```
+## Important Hardware Documentation Note
 
----
+The documentation identifies components from the supplied PCB render. Exact MCU GPIO assignments, sensor/ADC part numbers, connector pinouts, voltage/current ranges, board package URL and upload settings are intentionally marked for verification. Consult the approved schematic, BOM and tested board configuration before wiring or publishing code.
 
-
-#  Project Status
-
-| Component                     | Status            |
-| ----------------------------- | ----------------- |
-| VSDSquadron Ultra Integration | ✅ Completed       |
-| Custom Educational PCB        | ✅ Completed       |
-| LED Experiments               | 🔄 In Development      |
-| GPIO Experiments              | 🔄 In Development|
-| Sensor Experiments            | 🔄 In Development  |
-| ADC Experiments               | ✅ Completed  |
-| Voltage Measurement           | ✅ Completed  |
-| Current Measurement           | ✅ Completed  |
-| Energy Measurement            | ✅ Completed  |
-| Smart Energy Meter            | ✅ Completed  |
-
-
+Never connect mains voltage to this educational PCB. Use only verified, isolated, current-limited low-voltage DC sources within the documented hardware ratings.
